@@ -16,3 +16,5 @@ Pri inštanciovaní Wasm modulu, modul nemá prístup k ničomu z hostiteľskéh
 
 ### Inicializovanie Wasm pamäti v js súbore: 
 `new WebAssembly.Memory({initial: 1 });`
+
+
